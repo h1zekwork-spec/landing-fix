@@ -704,14 +704,11 @@ body {
 .allrecords .divT396Artboard .autoWrapper10 .divT396Elem2 {
   display: flex;
   position: absolute;
-  right: -19px;
-  bottom: -488px;
+  top: 1019px;
+  left: 363px;
   align-items: flex-start;
-  background: #f7f8fa;
-  padding: 264px 746px 560px 46px;
-  width: 1091px;
-  height: 923px;
-  filter: blur(25px);
+  width: 299px;
+  height: 99px;
 }
 .allrecords .divT396Artboard .autoWrapper10 .divT396Elem2 .divTnAtom24 {
   display: flex;
