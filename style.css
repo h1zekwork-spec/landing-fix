@@ -1,0 +1,4008 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+* {
+  box-sizing: border-box;
+}
+
+.allrecords {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #ffffff;
+  width: 1920px;
+  height: 12516px;
+}
+.allrecords p {
+  margin: 0;
+}
+.allrecords img {
+  display: block;
+}
+.allrecords .divTnAtom58 {
+  flex-shrink: 0;
+  align-self: stretch;
+  border-radius: 3000px;
+  background: #085dff;
+  height: 10px;
+}
+.allrecords .divTSldsBulletBody2 {
+  border-radius: 100px;
+  background: #ffffff;
+  width: 6px;
+  height: 6px;
+}
+.allrecords .divTSldsBulletBody {
+  border-radius: 100px;
+  background: #0052f0;
+  width: 6px;
+  height: 6px;
+}
+.allrecords .a7 {
+  flex-shrink: 0;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #8f8d8d;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .a4 {
+  flex-shrink: 0;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .component19 {
+  border-radius: 36px;
+  width: 50px;
+  height: 50px;
+  overflow: hidden;
+}
+.allrecords .a3 {
+  flex-shrink: 0;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #8f8d8d;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  font-weight: 200;
+}
+.allrecords .a {
+  flex-shrink: 0;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .component1 {
+  flex-shrink: 0;
+  width: 51px;
+  height: 50px;
+  overflow: hidden;
+}
+.allrecords .text {
+  flex-shrink: 0;
+  line-height: 8px;
+  letter-spacing: 0;
+  color: #ffffff;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  font-weight: 200;
+}
+.allrecords .a5 {
+  flex-shrink: 0;
+  line-height: 36px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 200;
+}
+.allrecords .h3TnAtom2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  width: 645px;
+  row-gap: 22px;
+}
+.allrecords .component68 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 62px;
+  background: #0052f0;
+  padding: 20px 3px 3px 2px;
+  width: 160px;
+  height: 50px;
+}
+.allrecords .component76 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 36px;
+  background: #0052f0;
+  padding-left: 1px;
+  width: 50px;
+  overflow: hidden;
+}
+.allrecords .component62 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 62px;
+  background: #0052f0;
+  padding: 20px 22px 3px;
+  width: 200px;
+  height: 50px;
+}
+.allrecords .divT396Artboard {
+  display: flex;
+  align-items: flex-start;
+  background: #f7f8fa;
+  padding-bottom: 82px;
+  width: 1920px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .component74 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .component74 .component15 {
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper4 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 530px;
+  margin-left: -874px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  padding-right: 149px;
+  padding-left: 904px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper .component6 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 62px;
+  background: #0052f0;
+  padding: 20px 32px 3px 30px;
+  width: 160px;
+  height: 50px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper .component7 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  border-radius: 36px;
+  background: #0052f0;
+  padding-left: 1px;
+  width: 50px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper .component12 {
+  margin-left: 10px;
+  border-radius: 36px;
+  width: 50px;
+  height: 50px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper2 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 101px;
+  padding-right: 0;
+  padding-left: 906px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper2 .component72 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 2px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper2 .component72 .component13 {
+  flex-shrink: 0;
+  width: 22px;
+  height: 28px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper2 .divTnAtom {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 2px;
+  margin-left: 18px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 149px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper2 .component73 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 2px;
+  margin-left: 38px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper2 .component73 .component14 {
+  flex-shrink: 0;
+  width: 18px;
+  height: 24px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper2 .divTnAtom2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 19px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 160px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper3 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 59px;
+  padding-right: 6px;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper3 .divTnAtom3 {
+  margin-left: -874px;
+  background: #f7f8fa;
+  width: 907px;
+  height: 160px;
+  filter: blur(5px);
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper3 .divTnAtom4 {
+  margin-top: 22px;
+  margin-left: 14px;
+  border-radius: 3000px;
+  width: 86px;
+  height: 86px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper3 .divTnAtom5 {
+  margin-top: 22px;
+  margin-left: 16px;
+  border-radius: 3000px;
+  width: 86px;
+  height: 86px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper3 .divTnAtom6 {
+  margin-top: 22px;
+  margin-left: 19px;
+  border-radius: 3000px;
+  width: 86px;
+  height: 86px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .autoWrapper3 .divTnAtom7 {
+  margin-top: 22px;
+  margin-left: 21px;
+  border-radius: 3000px;
+  width: 86px;
+  height: 86px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .divTnAtom9 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: space-between;
+  margin: 56px 138px 0px 893px;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 26px 21px 27px 30px;
+  min-width: 299px;
+}
+.allrecords .divT396Artboard .autoWrapper4 .divTnAtom9 .divTnAtom8 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 181px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard .autoWrapper5 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 682px;
+  margin-left: 13px;
+}
+.allrecords .divT396Artboard .autoWrapper5 .component75 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-right: 48px;
+  margin-left: 19px;
+}
+.allrecords .divT396Artboard .autoWrapper5 .component75 .component16 {
+  flex-shrink: 0;
+  width: 19px;
+  height: 21px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper5 .divTnAtom10 {
+  margin-top: 123px;
+  border-radius: 3000px;
+  width: 86px;
+  height: 86px;
+}
+.allrecords .divT396Artboard .autoWrapper10 {
+  position: relative;
+  margin-left: 61px;
+  width: 1389px;
+  height: 1191px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  align-items: flex-start;
+  padding: 54px 494px 1122px 117px;
+  width: 1389px;
+  height: 1191px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper6 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1389px;
+  height: 1191px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper6 .divTnAtom11 {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  opacity: 0.9;
+  width: 1389px;
+  height: 1191px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper6 .divTnAtom11 .bg11Png {
+  flex-shrink: 0;
+  align-self: stretch;
+  width: 1389px;
+  height: 1191px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper6 .divTnAtom12 {
+  position: absolute;
+  top: 826px;
+  left: 58px;
+  border-radius: 3000px;
+  width: 86px;
+  height: 86px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper6 .aTnAtom {
+  display: flex;
+  position: absolute;
+  top: 35px;
+  left: 1078px;
+  align-items: flex-start;
+  justify-content: space-between;
+  border: 1px solid #88aff6;
+  border-radius: 62px;
+  background: #ffffff;
+  padding: 18px 15px 18px 20px;
+  width: 194px;
+  height: 53px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper6 .aTnAtom .text2 {
+  padding: 2px 0px 3px;
+  width: 133px;
+  text-align: center;
+  line-height: 9px;
+  letter-spacing: 0;
+  color: #0052f0;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper6 .aTnAtom .component5 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 14px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper6 .aTnAtom .component5 .component17 {
+  flex-shrink: 0;
+  width: 11px;
+  height: 10px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper7 {
+  display: flex;
+  position: relative;
+  align-items: center;
+  align-self: stretch;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper7 .text3 {
+  padding: 2px 0px 3px;
+  width: 70px;
+  line-height: 9px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper7 .text4 {
+  margin: 0px 0px 0px 32px;
+  padding: 2px 0px 3px;
+  width: 102px;
+  line-height: 9px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper7 .text5 {
+  margin: 0px 0px 0px 16px;
+  padding: 2px 0px 3px;
+  width: 109px;
+  line-height: 9px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper7 .text6 {
+  margin: 0px 0px 0px 32px;
+  padding: 2px 0px 3px;
+  width: 176px;
+  line-height: 9px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem .autoWrapper7 .text7 {
+  padding: 2px 0px 3px;
+  width: 120px;
+  line-height: 9px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom13 {
+  position: absolute;
+  top: 826px;
+  left: -45px;
+  border-radius: 3000px;
+  width: 86px;
+  height: 86px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom14 {
+  position: absolute;
+  top: 792px;
+  right: -264px;
+  background: #f7f8fa;
+  width: 1509px;
+  height: 160px;
+  filter: blur(5px);
+}
+.allrecords .divT396Artboard .autoWrapper10 .h2TnAtom {
+  display: flex;
+  position: absolute;
+  top: 294px;
+  left: -586px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 9px;
+  padding-bottom: 10px;
+  width: 1050px;
+  height: 99px;
+  row-gap: 19px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .h2TnAtom .a2 {
+  flex-shrink: 0;
+  line-height: 31px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 31px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard .autoWrapper10 .h1TnAtom {
+  display: flex;
+  position: absolute;
+  top: 50px;
+  left: -403px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 336px;
+  height: 42px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom15 {
+  display: flex;
+  position: absolute;
+  top: 421px;
+  left: -586px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 589px;
+  height: 83px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .a1S2Png {
+  position: absolute;
+  top: 157px;
+  left: 202px;
+  width: 1029px;
+  height: 807px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom16 {
+  display: flex;
+  position: absolute;
+  top: 680px;
+  left: -90px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 126px;
+  height: 62px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom18 {
+  display: flex;
+  position: absolute;
+  top: 528px;
+  left: 152px;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 40px 43px 42px 27px;
+  width: 429px;
+  height: 227px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom18 .autoWrapper8 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: space-between;
+  padding-right: 10px;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom18 .autoWrapper8 .component18 {
+  margin-top: 5px;
+  width: 22px;
+  height: 22px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom18 .autoWrapper8 .text8 {
+  padding: 5px 0px 6px;
+  width: 306px;
+  line-height: 18px;
+  letter-spacing: -1px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom18 .divTnAtom17 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 16px;
+  margin-left: 45px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  width: 280px;
+  row-gap: 6px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom18 .autoWrapper9 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  justify-content: space-between;
+  margin-top: 19px;
+  padding-right: 0;
+  padding-left: 43px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .logovmpPng {
+  position: absolute;
+  top: 51px;
+  left: -584px;
+  width: 142px;
+  height: 44px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom20 {
+  display: flex;
+  position: absolute;
+  top: 1019px;
+  left: -277px;
+  align-items: flex-start;
+  justify-content: space-between;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 24px 10px 29px 32px;
+  width: 299px;
+  height: 99px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom20 .divTnAtom19 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 2px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 192px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom22 {
+  display: flex;
+  position: absolute;
+  top: 1019px;
+  left: 43px;
+  align-items: flex-start;
+  justify-content: space-between;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 24px 6px 29px 30px;
+  width: 299px;
+  height: 99px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divTnAtom22 .divTnAtom21 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 2px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 195px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem2 {
+  display: flex;
+  position: absolute;
+  right: -19px;
+  bottom: -488px;
+  align-items: flex-start;
+  background: #f7f8fa;
+  padding: 264px 746px 560px 46px;
+  width: 1091px;
+  height: 923px;
+  filter: blur(25px);
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem2 .divTnAtom24 {
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  justify-content: space-between;
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 24px 43px 29px 34px;
+  width: 299px;
+  min-width: 299px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem2 .divTnAtom24 .divTnAtom23 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 2px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 158px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .text9 {
+  position: absolute;
+  top: 0;
+  left: -616px;
+  padding: 56px 1213px 15px 578px;
+  width: 1920px;
+  height: 80px;
+  line-height: 9px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem3 {
+  display: flex;
+  position: absolute;
+  bottom: -9px;
+  left: -616px;
+  align-items: flex-start;
+  padding: 3px 19px 6px 1280px;
+  width: 1920px;
+  height: 80px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem3 .divTnAtom25 {
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  border-radius: 100px;
+  background: #ffffff;
+  padding: 11px 13px 10px 45px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem3 .divTnAtom25 .h2TnAtom2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 6px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  width: 261px;
+  row-gap: 6px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem3 .divTnAtom25 .component63 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 21px;
+  border-radius: 62px;
+  background: #0052f0;
+  padding-top: 20px;
+  padding-bottom: 3px;
+  width: 163px;
+  height: 50px;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem3 .divTnAtom25 .component77 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-left: 11px;
+  border-radius: 36px;
+  background: #0052f0;
+  padding-left: 1px;
+  width: 50px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard .autoWrapper10 .divT396Elem3 .divTnAtom25 .component110 {
+  margin-left: 8px;
+  border-radius: 36px;
+  width: 50px;
+  height: 50px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  background: #f7f8fa;
+  padding: 54px 22px 94px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard2 .text13 {
+  position: absolute;
+  top: 18px;
+  left: 3px;
+  flex-shrink: 0;
+  padding: 2px 0px 3px;
+  width: 176px;
+  height: 13px;
+  text-align: center;
+  line-height: 8px;
+  letter-spacing: 0;
+  color: #0051f0;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .aTnAtom2 {
+  flex-shrink: 0;
+  align-self: stretch;
+  opacity: 0.2;
+  border: 1px solid #0051f0;
+  border-radius: 62px;
+  background: #ffffff;
+  height: 50px;
+}
+.allrecords .divT396Artboard2 .a18Ni300Corrax4203 {
+  flex-shrink: 0;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #000000;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper11 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-right: 18px;
+  padding-left: 6px;
+}
+.allrecords .divT396Artboard2 .autoWrapper11 .h2TnAtom3 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  width: 802px;
+  row-gap: 22px;
+}
+.allrecords .divT396Artboard2 .autoWrapper11 .divTnAtom26 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 16px;
+  margin-left: 298px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 752px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 {
+  display: flex;
+  position: relative;
+  align-items: center;
+  align-self: stretch;
+  margin-top: 82px;
+  padding-right: 0;
+  padding-left: 3px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom28 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 24px 50px 51px 70px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom28 .divTnAtom27 {
+  width: 194px;
+  height: 227px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom28 .text10 {
+  margin: 14px 0px 0px 10px;
+  padding: 3px 0px;
+  width: 210px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom28 .autoWrapper12 {
+  position: relative;
+  margin-top: 3px;
+  margin-left: 10px;
+  width: 219px;
+  height: 32px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom28 .autoWrapper12 .text11 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 3px 0px 19px;
+  width: 219px;
+  height: 32px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom28 .autoWrapper12 .text12 {
+  position: absolute;
+  right: -26px;
+  bottom: -13px;
+  padding: 3px 0px;
+  width: 245px;
+  height: 16px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom28 .divSbs74842591417148 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin: 62px 35px 0px 13px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom31 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 32px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 40px 45px 51px 80px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom31 .divTnAtom29 {
+  margin-left: 11px;
+  width: 213px;
+  height: 208px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom31 .text14 {
+  margin: 18px 0px 0px;
+  padding: 3px 0px;
+  width: 210px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom31 .autoWrapper13 {
+  position: relative;
+  margin-top: 29px;
+  width: 205px;
+  height: 42px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom31 .autoWrapper13 .text15 {
+  position: absolute;
+  top: -26px;
+  right: -14px;
+  padding: 3px 0px 19px;
+  width: 219px;
+  height: 32px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom31 .autoWrapper13 .divTnAtom30 {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 205px;
+  height: 42px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom31 .autoWrapper13 .divTnAtom30 .a18Ni300Corrax4202 {
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom31 .autoWrapper13 .divTnAtom30 .a18Ni300Corrax420 {
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #0051f0;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom31 .autoWrapper13 .divTnAtom30 .aM2H13 {
+  flex-shrink: 0;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #000000;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom31 .divSbs74842591417156 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin: 27px 40px 0px 3px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom33 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 32px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 266px 26px 51px 80px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom33 .text16 {
+  padding: 3px 0px;
+  width: 210px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom33 .divTnAtom32 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 29px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 243px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom33 .divSbs748425914171482 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin: 27px 59px 0px 3px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom35 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 32px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 0px 30px 53px 38px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom35 .divTnAtom34 {
+  width: 280px;
+  height: 248px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom35 .text17 {
+  margin: 18px 0px 0px 42px;
+  padding: 3px 0px;
+  width: 210px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom35 .text18 {
+  margin: 30px 0px 0px 42px;
+  padding: 3px 0px;
+  width: 206px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom35 .divSbs748425914171483 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin: 50px 54px 0px 45px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom37 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 32px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 37px 43px 51px 61px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom37 .divTnAtom36 {
+  width: 245px;
+  height: 226px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom37 .text19 {
+  margin: 3px 0px 0px 21px;
+  padding: 3px 0px;
+  width: 210px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom37 .text20 {
+  margin: 32px 0px 0px 21px;
+  padding: 3px 0px;
+  width: 176px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom37 .divSbs748425914171484 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin: 50px 42px 0px 22px;
+}
+.allrecords .divT396Artboard2 .autoWrapper14 .divTnAtom38 {
+  position: absolute;
+  top: -11px;
+  left: 786px;
+  width: 293px;
+  height: 283px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 58px;
+  padding-right: 2px;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom41 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 5px 0px 50px 37px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom41 .divTnAtom39 {
+  width: 282px;
+  height: 224px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom41 .text21 {
+  margin: 37px 0px 0px 45px;
+  padding: 3px 0px;
+  width: 210px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom41 .divTnAtom40 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 27px;
+  margin-left: 45px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 267px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom41 .divSbs748425914171485 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin: 30px 85px 0px 46px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom43 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 5px;
+  margin-left: 37px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 11px 1px 50px 45px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom43 .divTnAtom42 {
+  width: 264px;
+  height: 240px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom43 .text22 {
+  margin: 14px 0px 0px 37px;
+  padding: 3px 0px;
+  width: 210px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom43 .text23 {
+  margin: 27px 0px 0px 37px;
+  padding: 4px 0px;
+  width: 267px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom43 .divSbs748425914171562 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin: 54px 85px 0px 38px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom45 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 2px;
+  margin-left: 32px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 13px 1px 48px 26px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom45 .divTnAtom44 {
+  width: 293px;
+  height: 232px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom45 .text24 {
+  margin: 22px 0px 0px 56px;
+  padding: 3px 0px;
+  width: 210px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom45 .text25 {
+  margin: 27px 0px 0px 56px;
+  padding: 4px 0px 25px;
+  width: 267px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom45 .divSbs748425914171563 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin: 33px 85px 0px 58px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom48 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 2px;
+  margin-left: 30px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 120px 101px 125px 110px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom48 .autoWrapper15 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: space-between;
+  padding-right: 0;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom48 .autoWrapper15 .component78 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 53px;
+  height: 53px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom48 .autoWrapper15 .component78 .component111 {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom48 .autoWrapper15 .divTnAtom46 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 3px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  width: 440px;
+  row-gap: 12px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom48 .autoWrapper15 .divTnAtom46 .a6 {
+  flex-shrink: 0;
+  line-height: 20px;
+  letter-spacing: -1px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom48 .divTnAtom47 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 26px;
+  margin-left: 78px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 370px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom48 .autoWrapper16 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  justify-content: space-between;
+  margin-top: 32px;
+  padding-right: 123px;
+  padding-left: 78px;
+}
+.allrecords .divT396Artboard2 .autoWrapper17 .divTnAtom48 .autoWrapper16 .component64 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 62px;
+  background: #0052f0;
+  padding: 20px 21px 3px 24px;
+  width: 200px;
+  height: 50px;
+}
+.allrecords .autoWrapper24 {
+  position: relative;
+  width: 1920px;
+  height: 1314px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  flex-direction: column;
+  align-items: center;
+  background: #f7f8fa;
+  padding-top: 40px;
+  width: 1920px;
+  height: 1314px;
+  row-gap: 40px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-right: 30px;
+  margin-left: 30px;
+  height: 1191px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .text27 {
+  flex-shrink: 0;
+  align-self: stretch;
+  line-height: 22px;
+  letter-spacing: 0;
+  color: #000000;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 200;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .text26 {
+  flex-shrink: 0;
+  align-self: stretch;
+  padding: 0px 0px 1px;
+  line-height: 22px;
+  letter-spacing: 0;
+  color: #000000;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 200;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .divTStoreCardTextwra3 {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-top: 19px;
+  padding-bottom: 12px;
+  row-gap: 8px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .divTStoreCardTextwra2 {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-top: 19px;
+  padding-bottom: 12px;
+  row-gap: 8px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .divTStoreCardTextwra2 .text31 {
+  flex-shrink: 0;
+  align-self: stretch;
+  padding: 0px 0px 22px;
+  width: 445px;
+  line-height: 22px;
+  letter-spacing: 0;
+  color: #000000;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 200;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .component52 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid rgba(0, 0, 0, 0);
+  border-radius: 45px;
+  background: #ffffff;
+  width: 45px;
+  height: 45px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .component52 .component112 {
+  flex-shrink: 0;
+  width: 25px;
+  height: 21px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .divJsProductImg {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  padding: 10px 10px 390px 390px;
+  background-image: url(images/mnl67saw-uhtrxin.png);
+  background-position: 0px 0px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-top: 19px;
+  padding-bottom: 1px;
+  row-gap: 8px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  column-gap: 3px;
+  padding-top: 4px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp .divTStoreProdPricePo {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  column-gap: 3px;
+  opacity: 0.5;
+  padding-right: 1px;
+  padding-left: 3px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp .divTStoreProdPricePo .a8 {
+  flex-shrink: 0;
+  line-height: 17px;
+  letter-spacing: 0;
+  color: #000000;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 200;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp .component65 {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  justify-content: center;
+  padding-bottom: 1px;
+  padding-left: 4px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp .component65 .text29 {
+  flex-shrink: 0;
+  line-height: 22px;
+  letter-spacing: 0;
+  color: #000000;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 200;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp .divTStoreCardPrice {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  max-width: 445px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp .divTStoreCardPrice .component2 {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  padding-bottom: 1px;
+  width: 51px;
+  height: 22px;
+  overflow: hidden;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp .divTStoreCardPrice .component2 .text28 {
+  display: flex;
+  align-items: center;
+  width: 51px;
+  height: 22px;
+  line-height: 22px;
+  letter-spacing: 0;
+  color: #000000;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 200;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp .divTStoreCardPriceOl {
+  display: inline-flex;
+  position: relative;
+  flex-shrink: 0;
+  align-items: center;
+  max-width: 445px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp .divTStoreCardPriceOl .component22 {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  padding-bottom: 1px;
+  width: 53px;
+  height: 22px;
+  overflow: hidden;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp .divTStoreCardPriceOl .component22 .text30 {
+  display: flex;
+  align-items: center;
+  width: 53px;
+  height: 22px;
+  line-height: 22px;
+  letter-spacing: 0;
+  color: #000000;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 200;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct .divTStoreCardTextwra .divJsStorePriceWrapp .divTStoreCardPriceOl .aAfter {
+  position: absolute;
+  top: 11px;
+  right: 1px;
+  left: -1px;
+  flex-shrink: 0;
+  background: #bdbdbd;
+  width: 106px;
+  height: 1px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 90px;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper18 .divJsProduct2 .divJsProductImg2 {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  padding: 10px 10px 390px 390px;
+  background-image: url(images/mnl67saw-sfwu0pu.png);
+  background-position: 0px 0px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper19 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper19 .divJsProduct3 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper19 .divJsProduct3 .divJsProductImg3 {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  padding: 10px 10px 390px 390px;
+  background-image: url(images/mnl67saw-v9o9xcn.png);
+  background-position: 0px 0px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper19 .divJsProduct4 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 90px;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper19 .divJsProduct4 .divJsProductImg4 {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  padding: 10px 10px 390px 390px;
+  background-image: url(images/mnl67saw-jdqvynn.png);
+  background-position: 0px 0px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper20 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper20 .divJsProduct5 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper20 .divJsProduct6 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 90px;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper20 .divJsProduct6 .divJsProductImg5 {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  padding: 10px 10px 390px 390px;
+  background-image: url(images/mnl67saw-j1elb6u.png);
+  background-position: 0px 0px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper21 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper21 .divJsProduct7 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper21 .divJsProduct7 .divJsProductImg6 {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  padding: 10px 10px 390px 390px;
+  background-image: url(images/mnl67saw-b9zdrq0.png);
+  background-position: 0px 0px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper21 .divJsProduct8 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 112px;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .preloaderElsEnd .autoWrapper21 .divJsProduct8 .divJsProductImg7 {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-start;
+  align-self: stretch;
+  padding: 10px 10px 390px 390px;
+  background-image: url(images/mnl67saw-zg4sewv.png);
+  background-position: 0px 0px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .divTStorePagination {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  align-content: center;
+  align-items: center;
+  align-self: stretch;
+  justify-content: center;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .divTStorePagination .text32 {
+  flex-shrink: 0;
+  line-height: 22px;
+  letter-spacing: 0;
+  color: #000000;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 200;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .divTStorePagination .divJsPaginationItemM {
+  display: inline-flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: flex-start;
+  padding-top: 7px;
+  padding-right: 7px;
+  min-width: 43px;
+  min-height: 43px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .divTStorePagination .divJsPaginationItemM .component66 {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  align-self: stretch;
+  justify-content: center;
+  border: 1px solid #0052f0;
+  border-radius: 100px;
+  padding: 6px 14px;
+  min-width: 36px;
+  min-height: 36px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .divTStorePagination .divJsPaginationItemM2 {
+  display: inline-flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: flex-start;
+  padding-top: 7px;
+  padding-right: 7px;
+  min-width: 41px;
+  min-height: 41px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .divTStorePagination .divJsPaginationItemM2 .component67 {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  align-self: stretch;
+  justify-content: center;
+  opacity: 0.4;
+  border-radius: 100px;
+  padding: 6px 13px;
+  min-width: 34px;
+  min-height: 34px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .divTStorePagination .divJsPaginationItemM3 {
+  display: inline-flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: flex-start;
+  padding-top: 7px;
+  padding-right: 7px;
+  min-width: 41px;
+  min-height: 41px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .divTStorePagination .divJsPaginationItemM3 .component79 {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  align-self: stretch;
+  justify-content: center;
+  opacity: 0.4;
+  border-radius: 100px;
+  padding: 9px;
+  min-width: 34px;
+  min-height: 34px;
+}
+.allrecords .autoWrapper24 .classesTTextTTextXxs .divTStorePagination .divJsPaginationItemM3 .component79 .component113 {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  overflow: hidden;
+}
+.allrecords .autoWrapper24 .divT396Artboard3 {
+  position: absolute;
+  bottom: -841px;
+  left: 0;
+  background: #f7f8fa;
+  width: 1920px;
+  height: 841px;
+  overflow: hidden;
+}
+.allrecords .autoWrapper24 .divT396Artboard3 .divT396Elem4 {
+  display: flex;
+  position: absolute;
+  top: 66px;
+  left: 840px;
+  align-items: flex-start;
+  padding: 232px 147px 155px 378px;
+  width: 1058px;
+  height: 640px;
+  background-image: url(images/mnl67saw-efflwp2.png);
+  background-position: 0px 0px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .autoWrapper24 .divT396Artboard3 .divT396Elem4 .divTnAtom50 {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  align-items: flex-start;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 38px 16px 38px 30px;
+}
+.allrecords .autoWrapper24 .divT396Artboard3 .divT396Elem4 .divTnAtom50 .autoWrapper22 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  justify-content: space-between;
+  padding-right: 0;
+  padding-left: 0;
+}
+.allrecords .autoWrapper24 .divT396Artboard3 .divT396Elem4 .divTnAtom50 .autoWrapper22 .component114 {
+  width: 22px;
+  height: 22px;
+  overflow: hidden;
+}
+.allrecords .autoWrapper24 .divT396Artboard3 .divT396Elem4 .divTnAtom50 .autoWrapper22 .text33 {
+  padding: 6px 0px;
+  width: 440px;
+  line-height: 20px;
+  letter-spacing: -1px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: 200;
+}
+.allrecords .autoWrapper24 .divT396Artboard3 .divT396Elem4 .divTnAtom50 .divTnAtom49 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 14px;
+  margin-left: 46px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 370px;
+  row-gap: 8px;
+}
+.allrecords .autoWrapper24 .divT396Artboard3 .divT396Elem4 .divTnAtom50 .autoWrapper23 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding-right: 165px;
+  padding-left: 46px;
+}
+.allrecords .autoWrapper24 .divT396Artboard3 .divTnAtom51 {
+  display: flex;
+  position: absolute;
+  top: 330px;
+  right: 930px;
+  left: 32px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  width: 958px;
+  height: 173px;
+  row-gap: 22px;
+}
+.allrecords .divT396Artboard4 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: space-between;
+  margin-top: 841px;
+  background: #f7f8fa;
+  padding: 78px 32px 164px 26px;
+  min-width: 1920px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard4 .autoWrapper25 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+}
+.allrecords .divT396Artboard4 .autoWrapper25 .divTnAtom52 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 6px;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  width: 701px;
+  row-gap: 22px;
+}
+.allrecords .divT396Artboard4 .autoWrapper25 .divTSldsContainer {
+  display: flex;
+  align-items: center;
+  margin-top: 54px;
+  width: 803px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard4 .autoWrapper25 .divTSldsContainer .divTWidth {
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  margin-right: -4015px;
+  margin-left: -803px;
+  padding-right: 4015px;
+  padding-left: 803px;
+}
+.allrecords .divT396Artboard4 .autoWrapper25 .divTSldsContainer .divTWidth .divTnAtomSldsImg {
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 406px 366px 20px;
+  width: 803px;
+  min-width: 803px;
+  background-image: url(images/mnl67saw-fs5lxcb.png);
+  background-position: 8px 0px;
+  background-size: 98.13% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 6px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper26 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  padding-right: 0;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper26 .text34 {
+  padding: 9px 0px 10px;
+  width: 189px;
+  line-height: 31px;
+  letter-spacing: -3px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 31px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper26 .text35 {
+  margin: 0px 0px 0px 32px;
+  padding: 9px 0px 10px;
+  width: 181px;
+  line-height: 31px;
+  letter-spacing: -3px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 31px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper26 .text36 {
+  margin: 0px 0px 0px 30px;
+  padding: 9px 0px 10px;
+  width: 205px;
+  line-height: 31px;
+  letter-spacing: -3px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 31px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper26 .text37 {
+  margin: 0px 0px 0px 32px;
+  padding: 9px 0px 10px;
+  width: 98px;
+  line-height: 31px;
+  letter-spacing: -3px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 31px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .text38 {
+  margin: 24px 0px 0px 2px;
+  padding: 4px 0px 5px;
+  width: 397px;
+  line-height: 14px;
+  letter-spacing: 0;
+  color: #959595;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin: 42px 38px 0px 3px;
+  padding: 4px 6px 4px 0px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .a10 {
+  display: flex;
+  align-items: center;
+  width: 611px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .a9 {
+  display: flex;
+  align-items: center;
+  margin: 8px 0px 0px;
+  width: 706px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .a3Dslm1540 {
+  display: flex;
+  align-items: center;
+  margin: 8px 0px 0px;
+  width: 713px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .a1000 {
+  display: flex;
+  align-items: center;
+  margin: 8px 0px 0px;
+  width: 437px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .a20 {
+  display: flex;
+  align-items: center;
+  margin: 29px 0px 0px;
+  width: 614px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .a11 {
+  display: flex;
+  align-items: center;
+  margin: 8px 0px 0px;
+  width: 719px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .aIso9001As9100Iso134 {
+  display: flex;
+  align-items: center;
+  margin: 8px 0px 0px;
+  width: 675px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .aIiicnas {
+  display: flex;
+  align-items: center;
+  margin: 8px 0px 0px;
+  width: 677px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .a111 {
+  display: flex;
+  align-items: center;
+  margin: 8px 0px 0px;
+  width: 714px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .vMPowder {
+  display: flex;
+  align-items: center;
+  margin: 8px 0px 0px;
+  width: 700px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .a12 {
+  display: flex;
+  align-items: center;
+  margin: 8px 0px 0px;
+  width: 451px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom53 .a13 {
+  display: flex;
+  align-items: center;
+  margin: 8px 0px 0px;
+  width: 183px;
+  height: 13px;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 72px;
+  padding-right: 16px;
+  padding-left: 2px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper27 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 16px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper27 .text39 {
+  padding: 9px 0px 10px;
+  width: 317px;
+  line-height: 30px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper27 .divTnAtom54 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 14px;
+  margin-left: 3px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 181px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper27 .text40 {
+  margin: 27px 0px 0px 2px;
+  padding: 9px 0px 10px;
+  width: 226px;
+  line-height: 30px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper27 .divTnAtom55 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 14px;
+  margin-left: 2px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 203px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper27 .text41 {
+  margin: 27px 0px 0px;
+  padding: 9px 0px 10px;
+  width: 272px;
+  line-height: 30px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper27 .divTnAtom56 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 14px;
+  margin-left: 2px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 237px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper27 .text42 {
+  margin: 24px 0px 0px;
+  padding: 9px 0px 10px;
+  width: 168px;
+  line-height: 31px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 31px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper27 .divTnAtom57 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 11px;
+  margin-left: 3px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 112px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper29 {
+  position: relative;
+  margin-left: 6px;
+  width: 426px;
+  height: 565px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper29 .divT396Elem6 {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  align-items: flex-start;
+  border-radius: 25px;
+  background: #ffffff;
+  padding-top: 16px;
+  padding-bottom: 42px;
+  width: 426px;
+  height: 565px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper29 .divT396Elem6 .divSbs74842592117148 {
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  padding: 22px 370px 466px 37px;
+  background-image: url(images/mnl67saw-ypcv95f.png);
+  background-position: -1px 0px;
+  background-size: 100.22% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper29 .divT396Elem6 .divSbs74842592117148 .divT396Elem5 {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  align-items: flex-start;
+  justify-content: center;
+  border-radius: 3000px;
+  background: #b9d1ff;
+  padding-right: 5px;
+  padding-left: 5px;
+  height: 19px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper29 .divTnAtom60 {
+  display: flex;
+  position: absolute;
+  top: 278px;
+  right: -8px;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #ffffff;
+  padding: 64px 10px 27px 69px;
+  width: 434px;
+  height: 250px;
+  filter: blur(6px);
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper29 .divTnAtom60 .text43 {
+  margin: 0px 0px 0px 2px;
+  padding: 5px 0px 6px;
+  width: 354px;
+  line-height: 18px;
+  letter-spacing: -1px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper29 .divTnAtom60 .divTnAtom59 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 16px;
+  margin-left: 3px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 307px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper29 .divTnAtom60 .autoWrapper28 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  justify-content: space-between;
+  margin-top: 22px;
+  padding-right: 40px;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .autoWrapper30 .autoWrapper29 .text44 {
+  position: absolute;
+  top: 42px;
+  right: -16px;
+  padding: 3px 0px;
+  width: 154px;
+  height: 16px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard4 .autoWrapper31 .divTnAtom61 {
+  position: absolute;
+  top: 557px;
+  left: 470px;
+  width: 128px;
+  height: 213px;
+}
+.allrecords .divT396Artboard5 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #f7f8fa;
+  padding: 38px 0px 68px 30px;
+  width: 1920px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard5 .divTnAtom62 {
+  display: flex;
+  position: absolute;
+  top: 205px;
+  right: -5px;
+  left: -3px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 64px 1533px 7px 34px;
+  width: 1928px;
+  height: 964px;
+  row-gap: 13px;
+  background-image: url(images/mnl67saw-dwi8ly6.png);
+  background-position: 0px 0px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .divT396Artboard5 .divTnAtom62 .jiangsuViloryAdvance {
+  flex-shrink: 0;
+  line-height: 22px;
+  letter-spacing: -1px;
+  color: #ffffff;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard5 .divTnAtom63 {
+  display: flex;
+  position: absolute;
+  top: 1277px;
+  right: 859px;
+  left: 5px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 7px;
+  width: 1056px;
+  height: 738px;
+}
+.allrecords .divT396Artboard5 .divTnAtom63 .sam14Mp4 {
+  flex-shrink: 0;
+  align-self: stretch;
+  width: 1056px;
+  height: 731px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard5 .divTnAtom64 {
+  display: flex;
+  position: absolute;
+  top: 1886px;
+  right: 838px;
+  left: -6px;
+  align-items: flex-start;
+  justify-content: space-between;
+  background: #f7f8fa;
+  padding: 123px 210px 21px 216px;
+  width: 1088px;
+  height: 160px;
+}
+.allrecords .divT396Artboard5 .divTnAtom64 .text45 {
+  padding: 3px 0px;
+  width: 145px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #395faa;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard5 .divTnAtom64 .text46 {
+  padding: 3px 0px;
+  width: 117px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #395faa;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard5 .divTnAtom64 .text47 {
+  padding: 3px 0px;
+  width: 107px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #395faa;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard5 .divTnAtom64 .text48 {
+  padding: 3px 0px;
+  width: 93px;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #395faa;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard5 .autoWrapper32 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-right: 37px;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard5 .autoWrapper32 .divTnAtom65 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  width: 704px;
+  row-gap: 22px;
+}
+.allrecords .divT396Artboard5 .autoWrapper32 .divTnAtom66 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 14px;
+  margin-left: 392px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 757px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard5 .autoWrapper33 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  z-index: 1;
+  margin-top: 462px;
+  padding-right: 122px;
+  padding-left: 2px;
+}
+.allrecords .divT396Artboard5 .autoWrapper33 .divTnAtom67 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 648px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 366px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard5 .autoWrapper33 .divTnAtom70 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 750px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 10px 9px 74px 11px;
+}
+.allrecords .divT396Artboard5 .autoWrapper33 .divTnAtom70 .divTSldsContainer2 {
+  display: flex;
+  align-items: center;
+  border-radius: 32px;
+  width: 629px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard5 .autoWrapper33 .divTnAtom70 .divTSldsContainer2 .divTWidth2 {
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  margin-right: -1887px;
+  margin-left: -629px;
+  padding-right: 1887px;
+  padding-left: 629px;
+}
+.allrecords .divT396Artboard5 .autoWrapper33 .divTnAtom70 .divTSldsContainer2 .divTWidth2 .divTnAtomSldsImg2 {
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 323px 295px 20px;
+  width: 629px;
+  min-width: 629px;
+  background-image: url(images/mnl67saw-8xde2gj.png);
+  background-position: -2px 0px;
+  background-size: 100.64% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .divT396Artboard5 .autoWrapper33 .divTnAtom70 .text49 {
+  margin: 43px 0px 0px 88px;
+  padding: 7px 0px 8px;
+  width: 493px;
+  line-height: 24px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 24px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard5 .autoWrapper33 .divTnAtom70 .divTnAtom68 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 24px;
+  margin-left: 91px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 507px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard5 .autoWrapper33 .divTnAtom70 .text50 {
+  margin: 32px 0px 0px 88px;
+  padding: 7px 0px 8px;
+  width: 138px;
+  line-height: 24px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 24px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard5 .autoWrapper33 .divTnAtom70 .divTnAtom69 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 22px;
+  margin-left: 91px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 234px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard5 .divTnAtom71 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 122px;
+  margin-left: 1118px;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  width: 794px;
+  row-gap: 22px;
+}
+.allrecords .divT396Artboard5 .divTnAtom72 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 32px;
+  margin-left: 1122px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 667px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard5 .divTnAtom73 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  z-index: 2;
+  margin-top: 176px;
+  margin-left: 3px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 108px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard5 .divTnAtom73 .a14 {
+  flex-shrink: 0;
+  line-height: 13px;
+  letter-spacing: 0;
+  color: #1d1c1c;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 1px;
+  background: #f7f8fa;
+  padding: 40px 14px 88px 13px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  padding-right: 0;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .component115 {
+  flex-shrink: 0;
+  width: 64px;
+  height: 67px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom76 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 48px 158px 51px 53px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom76 .autoWrapper34 {
+  position: absolute;
+  top: 0;
+  left: 51px;
+  width: 542px;
+  height: 450px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom76 .autoWrapper34 .divT396Elem7 {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 53px;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 490px;
+  height: 450px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom76 .autoWrapper34 .divT396Elem7 .divTnAtom74 {
+  flex-shrink: 0;
+  align-self: stretch;
+  opacity: 0.25;
+  width: 490px;
+  height: 450px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom76 .autoWrapper34 .text51 {
+  position: absolute;
+  top: 266px;
+  left: 0;
+  padding: 5px 0px 6px;
+  width: 450px;
+  height: 29px;
+  line-height: 18px;
+  letter-spacing: -1px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom76 .autoWrapper35 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-right: 0;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom76 .autoWrapper35 .component710 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+  justify-content: center;
+  margin-right: 318px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom76 .autoWrapper35 .divTnAtom75 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 200px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 382px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom79 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 56px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 48px 78px 51px 53px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom79 .divT396Elem8 {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 320px;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 25px;
+  padding: 54px 46px 0px 61px;
+  width: 274px;
+  height: 450px;
+  background-image: url(images/mnl67saw-n7kqlb5.png);
+  background-position: -1px 0px;
+  background-size: 100.81% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom79 .divT396Elem8 .divTnAtom77 {
+  flex-shrink: 0;
+  align-self: stretch;
+  border-radius: 12px;
+  width: 166px;
+  height: 123px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom79 .component711 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+  justify-content: center;
+  z-index: 1;
+  margin-right: 398px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom79 .text52 {
+  margin: 150px 0px 0px;
+  padding: 5px 0px 6px;
+  width: 462px;
+  line-height: 18px;
+  letter-spacing: -1px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom79 .component712 {
+  display: flex;
+  position: absolute;
+  top: 51px;
+  right: 482px;
+  left: 51px;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 11px;
+  background: #ffffff;
+  padding: 16px 14px 0px 16px;
+  width: 61px;
+  height: 64px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom79 .component712 .component116 {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .divTnAtom79 .divTnAtom78 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 21px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 437px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .autoWrapper36 {
+  position: relative;
+  margin-left: 56px;
+  width: 594px;
+  height: 450px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .autoWrapper36 .component713 {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 48px 474px 334px 56px;
+  width: 594px;
+  height: 450px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .autoWrapper36 .divT396Elem9 {
+  display: flex;
+  position: absolute;
+  top: 0;
+  right: -2px;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 381px;
+  height: 429px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .autoWrapper36 .divT396Elem9 .divTnAtom80 {
+  flex-shrink: 0;
+  align-self: stretch;
+  opacity: 0.4;
+  width: 381px;
+  height: 429px;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .autoWrapper36 .text53 {
+  position: absolute;
+  top: 266px;
+  left: 53px;
+  padding: 5px 0px 6px;
+  width: 501px;
+  height: 29px;
+  line-height: 18px;
+  letter-spacing: -1px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper37 .autoWrapper36 .divTnAtom81 {
+  display: flex;
+  position: absolute;
+  top: 315px;
+  left: 53px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 426px;
+  height: 62px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: space-between;
+  margin-top: 147px;
+  padding-right: 29px;
+  padding-left: 19px;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper38 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 3px;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper38 .h3TnAtom {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 11px;
+  padding-bottom: 12px;
+  width: 926px;
+  row-gap: 22px;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper38 .h3TnAtom .iSo9100 {
+  flex-shrink: 0;
+  line-height: 37px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 31px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper38 .divT396Elem10 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 70px;
+  margin-right: 174px;
+  border-radius: 23px;
+  padding: 27px 626px 0px 27px;
+  height: 507px;
+  background-image: url(images/mnl67saw-xkii0pl.png);
+  background-position: 0px -1px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper38 .divT396Elem10 .divTnAtom82 {
+  flex-shrink: 0;
+  align-self: stretch;
+  border-radius: 14px;
+  width: 99px;
+  height: 98px;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper39 {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper39 .divTnAtom83 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 40px;
+  margin-left: 3px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 723px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper39 .text54 {
+  margin: 61px 0px 0px;
+  padding: 9px 0px 10px;
+  width: 288px;
+  line-height: 30px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper39 .divTnAtom84 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 14px;
+  margin-left: 3px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 213px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper39 .text55 {
+  margin: 21px 0px 0px 2px;
+  padding: 9px 0px 10px;
+  width: 226px;
+  line-height: 30px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper39 .divTnAtom85 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 14px;
+  margin-left: 3px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 245px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper39 .text56 {
+  margin: 22px 0px 0px;
+  padding: 9px 0px 10px;
+  width: 226px;
+  line-height: 30px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper40 .autoWrapper39 .text57 {
+  position: absolute;
+  top: 701px;
+  left: 91px;
+  padding: 9px 0px 10px;
+  width: 34px;
+  height: 50px;
+  line-height: 31px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 31px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper43 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: space-between;
+  margin-top: 13px;
+  padding-right: 490px;
+  padding-left: 53px;
+}
+.allrecords .divT396Artboard6 .autoWrapper43 .autoWrapper42 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 16px;
+}
+.allrecords .divT396Artboard6 .autoWrapper43 .autoWrapper42 .autoWrapper41 {
+  position: relative;
+  margin-left: 251px;
+  width: 205px;
+  height: 29px;
+}
+.allrecords .divT396Artboard6 .autoWrapper43 .autoWrapper42 .autoWrapper41 .text58 {
+  position: absolute;
+  top: 0;
+  left: -251px;
+  padding: 5px 0px 6px;
+  width: 189px;
+  height: 29px;
+  line-height: 18px;
+  letter-spacing: -1px;
+  color: #0051f0;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper43 .autoWrapper42 .autoWrapper41 .text59 {
+  position: absolute;
+  top: 0;
+  left: -122px;
+  padding: 5px 0px 6px;
+  width: 181px;
+  height: 29px;
+  line-height: 18px;
+  letter-spacing: -1px;
+  color: #0051f0;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper43 .autoWrapper42 .autoWrapper41 .text60 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 5px 0px 6px;
+  width: 205px;
+  height: 29px;
+  line-height: 18px;
+  letter-spacing: -1px;
+  color: #0051f0;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper43 .autoWrapper42 .autoWrapper41 .text61 {
+  position: absolute;
+  top: 0;
+  right: -38px;
+  padding: 5px 0px 6px;
+  width: 98px;
+  height: 29px;
+  line-height: 18px;
+  letter-spacing: -1px;
+  color: #0051f0;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper43 .autoWrapper42 .divTnAtom86 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 14px;
+  padding-top: 3px;
+  padding-bottom: 4px;
+  width: 445px;
+  row-gap: 7px;
+}
+.allrecords .divT396Artboard6 .autoWrapper43 .autoWrapper42 .divTnAtom86 .aJiangsuVilory {
+  flex-shrink: 0;
+  line-height: 12px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard6 .autoWrapper43 .divTnAtom87 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 262px;
+  row-gap: 8px;
+}
+.allrecords .divT396Elem12 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  background: #f7f8fa;
+  padding: 51px 32px 51px 30px;
+}
+.allrecords .divT396Elem12 .divTnAtom90 {
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 91px 99px 83px 114px;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .component117 {
+  margin-top: 3px;
+  width: 248px;
+  height: 250px;
+  overflow: hidden;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .divTnAtom88 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 42px;
+  margin-left: 120px;
+  padding-top: 8px;
+  padding-bottom: 9px;
+  width: 661px;
+  row-gap: 17px;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .divTnAtom88 .a15 {
+  flex-shrink: 0;
+  line-height: 29px;
+  letter-spacing: -1px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 24px;
+  font-weight: 200;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 {
+  position: relative;
+  margin-left: 136px;
+  width: 480px;
+  height: 278px;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .component715 {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  align-items: center;
+  padding-right: 1px;
+  width: 480px;
+  height: 278px;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .component715 .component120 {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  align-items: flex-start;
+  padding: 50px 43px 56px;
+  overflow: hidden;
+  background-image: url(images/mnl67s9m-lf66i3t.svg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .component715 .component120 .divT396Elem11 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: center;
+  margin-right: 374px;
+  border-radius: 3000px;
+  background: #b9d1ff;
+  padding-right: 5px;
+  padding-left: 5px;
+  height: 19px;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .component715 .component120 .divTnAtom89 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 16px;
+  margin-left: 43px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  width: 261px;
+  row-gap: 6px;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .component715 .component120 .autoWrapper44 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 13px;
+  padding-right: 0;
+  padding-left: 43px;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .component715 .component120 .autoWrapper44 .component714 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 6px;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .component715 .component120 .autoWrapper44 .component714 .component118 {
+  flex-shrink: 0;
+  width: 13px;
+  height: 13px;
+  overflow: hidden;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .component715 .component120 .autoWrapper44 .text62 {
+  margin: 0px 0px 0px 8px;
+  width: 122px;
+  letter-spacing: -1px;
+  color: #1f1f1f;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .component715 .component120 .autoWrapper44 .component119 {
+  margin-top: 6px;
+  margin-left: 18px;
+  width: 13px;
+  height: 13px;
+  overflow: hidden;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .component715 .component120 .autoWrapper44 .text63 {
+  margin: 0px 0px 0px 10px;
+  width: 168px;
+  letter-spacing: 0;
+  color: #1f1f1f;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .component715 .component120 .autoWrapper45 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  justify-content: space-between;
+  margin-top: 24px;
+  padding-right: 37px;
+  padding-left: 42px;
+}
+.allrecords .divT396Elem12 .divTnAtom90 .autoWrapper46 .text64 {
+  position: absolute;
+  top: 43px;
+  right: -45px;
+  padding: 5px 0px 6px;
+  width: 440px;
+  height: 29px;
+  line-height: 18px;
+  letter-spacing: -1px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard7 {
+  display: flex;
+  align-items: flex-start;
+  background: #f7f8fa;
+  padding: 110px 0px 159px 30px;
+  width: 1920px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard7 .autoWrapper47 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+}
+.allrecords .divT396Artboard7 .autoWrapper47 .group1321316765Png {
+  margin-top: 75px;
+  margin-left: 2px;
+  width: 1768px;
+  height: 207px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard7 .a1FffPng {
+  margin-top: 189px;
+  margin-left: 21px;
+  width: 1403px;
+  height: 206px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard8 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  background: #f7f8fa;
+  padding: 72px 11px 152px 8px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard8 .autoWrapper50 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: space-between;
+  padding-right: 98px;
+  padding-left: 26px;
+}
+.allrecords .divT396Artboard8 .autoWrapper50 .divTnAtom91 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 11px;
+  padding-bottom: 11px;
+  width: 949px;
+  row-gap: 22px;
+}
+.allrecords .divT396Artboard8 .autoWrapper50 .autoWrapper49 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 6px;
+}
+.allrecords .divT396Artboard8 .autoWrapper50 .autoWrapper49 .divTnAtom92 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  width: 659px;
+  row-gap: 8px;
+}
+.allrecords .divT396Artboard8 .autoWrapper50 .autoWrapper49 .autoWrapper48 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  justify-content: space-between;
+  margin-top: 29px;
+  padding-right: 344px;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 {
+  display: flex;
+  position: relative;
+  align-items: center;
+  align-self: stretch;
+  margin-top: 85px;
+  padding-right: 0;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .divTnAtom93 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 32px 5px 43px 32px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .divTnAtom93 .text65 {
+  margin: 0px 0px 0px 37px;
+  padding: 3px 0px;
+  width: 210px;
+  text-align: center;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .divTnAtom93 .aDialogTnAtom {
+  margin-top: 30px;
+  width: 312px;
+  height: 314px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .divTnAtom93 .component69 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 45px;
+  margin-left: 62px;
+  border-radius: 62px;
+  background: #0052f0;
+  padding: 20px 3px 3px 2px;
+  width: 160px;
+  height: 50px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .divTnAtom94 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 40px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 32px 70px 42px 69px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .divTnAtom94 .text66 {
+  padding: 3px 0px;
+  width: 210px;
+  text-align: center;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .divTnAtom94 .component610 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 390px;
+  border-radius: 62px;
+  background: #0052f0;
+  padding: 20px 3px 3px 2px;
+  width: 160px;
+  height: 50px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .component611 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 38px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 35px 37px 3px;
+  width: 349px;
+  height: 530px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .autoWrapper51 {
+  position: relative;
+  margin-left: 40px;
+  width: 349px;
+  height: 530px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .autoWrapper51 .divTnAtom95 {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 32px 38px 43px;
+  width: 349px;
+  height: 530px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .autoWrapper51 .divTnAtom95 .text67 {
+  padding: 3px 0px;
+  width: 272px;
+  text-align: center;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .autoWrapper51 .divTnAtom95 .component612 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 389px;
+  border-radius: 62px;
+  background: #0052f0;
+  padding: 20px 3px 3px 2px;
+  width: 160px;
+  height: 50px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .autoWrapper51 .aDialogTnAtom2 {
+  position: absolute;
+  top: 90px;
+  right: -21px;
+  width: 370px;
+  height: 291px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .divTnAtom96 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 38px;
+  border-radius: 25px;
+  background: #ffffff;
+  padding: 32px 0px 43px 8px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .divTnAtom96 .text68 {
+  margin: 0px 0px 0px 27px;
+  padding: 3px 0px;
+  width: 278px;
+  text-align: center;
+  line-height: 10px;
+  letter-spacing: 0;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .divTnAtom96 .aDialogTnAtom3 {
+  margin-top: 82px;
+  width: 341px;
+  height: 243px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .divTnAtom96 .component613 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 64px;
+  margin-left: 86px;
+  border-radius: 62px;
+  background: #0052f0;
+  padding: 20px 3px 3px 2px;
+  width: 160px;
+  height: 50px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .autoWrapper52 {
+  position: absolute;
+  top: -11px;
+  left: 432px;
+  width: 696px;
+  height: 510px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .autoWrapper52 .aDialogTnAtom4 {
+  position: absolute;
+  top: 59px;
+  left: 0;
+  width: 344px;
+  height: 347px;
+}
+.allrecords .divT396Artboard8 .autoWrapper53 .autoWrapper52 .divSbs74842593117149 {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 381px;
+  align-items: flex-start;
+  padding: 450px 98px 11px 58px;
+  width: 315px;
+  height: 510px;
+  background-image: url(images/mnl67saw-q09azfo.png);
+  background-position: -1px 0px;
+  background-size: 100.04% 100%;
+  background-repeat: no-repeat;
+}
+.allrecords .divT396Artboard9 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  background: #f7f8fa;
+  padding: 53px 14px 128px 30px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper56 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  padding-right: 8px;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper56 .text69 {
+  padding: 9px 0px 10px;
+  width: 234px;
+  line-height: 30px;
+  letter-spacing: -2px;
+  color: #111111;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper56 .autoWrapper54 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+  margin-top: 10px;
+  margin-left: 24px;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper56 .autoWrapper54 .component716 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper56 .autoWrapper54 .component716 .component121 {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper56 .autoWrapper54 .component122 {
+  margin-top: 11px;
+  width: 14px;
+  height: 14px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper56 .autoWrapper55 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 6px;
+  margin-left: 16px;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper56 .autoWrapper55 .text70 {
+  width: 154px;
+  letter-spacing: 0;
+  color: #1f1f1f;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper56 .autoWrapper55 .text71 {
+  margin: 12px 0px 0px;
+  width: 176px;
+  letter-spacing: 0;
+  color: #1f1f1f;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper57 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  margin-top: 128px;
+  padding-right: 0;
+  padding-left: 5px;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper57 .divTnAtom97 {
+  width: 112px;
+  height: 34px;
+}
+.allrecords .divT396Artboard9 .autoWrapper58 .autoWrapper57 .divTnAtom98 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 30px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  width: 325px;
+  row-gap: 6px;
+}
+.allrecords .divT396Artboard9 .component717 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 6px;
+  margin-left: 10px;
+  border-radius: 36px;
+  background: #0052f0;
+  padding-left: 1px;
+  width: 50px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard9 .autoWrapper60 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 6px;
+  margin-left: 2px;
+}
+.allrecords .divT396Artboard9 .autoWrapper60 .autoWrapper59 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  padding-right: 262px;
+  padding-left: 14px;
+}
+.allrecords .divT396Artboard9 .autoWrapper60 .autoWrapper59 .component718 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-left: 16px;
+  border-radius: 36px;
+  background: #0052f0;
+  padding-left: 1px;
+  width: 50px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard9 .autoWrapper60 .text72 {
+  margin: 118px 0px 0px;
+  width: 458px;
+  letter-spacing: 0;
+  color: #1f1f1f;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper61 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 5px;
+  margin-left: 131px;
+}
+.allrecords .divT396Artboard9 .autoWrapper61 .text73 {
+  width: 126px;
+  letter-spacing: 0;
+  color: #1f1f1f;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper61 .text74 {
+  margin: 156px 0px 0px;
+  width: 118px;
+  letter-spacing: 0;
+  color: #1f1f1f;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 3px;
+  margin-left: 35px;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper64 {
+  display: flex;
+  align-items: flex-start;
+  align-self: stretch;
+  justify-content: space-between;
+  padding-right: 16px;
+  padding-left: 22px;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper64 .autoWrapper62 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  margin-top: 5px;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper64 .autoWrapper62 .text75 {
+  padding: 2px 0px 3px;
+  width: 138px;
+  line-height: 8px;
+  letter-spacing: 0;
+  color: #737373;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper64 .autoWrapper62 .text76 {
+  margin: 13px 0px 0px;
+  padding: 2px 0px 3px;
+  width: 115px;
+  line-height: 8px;
+  letter-spacing: 0;
+  color: #737373;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper64 .autoWrapper63 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+  margin-top: 5px;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper64 .autoWrapper63 .text77 {
+  padding: 2px 0px 3px;
+  width: 160px;
+  line-height: 8px;
+  letter-spacing: 0;
+  color: #737373;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper64 .autoWrapper63 .text78 {
+  margin: 13px 0px 0px;
+  padding: 2px 0px 3px;
+  width: 160px;
+  line-height: 8px;
+  letter-spacing: 0;
+  color: #737373;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper64 .aTnAtom3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 62px;
+  background: #ffffff;
+  padding: 19px 18px 19px 22px;
+  width: 205px;
+  min-width: 205px;
+  height: 53px;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper64 .aTnAtom3 .text79 {
+  padding: 2px 0px 3px;
+  width: 144px;
+  text-align: center;
+  line-height: 9px;
+  letter-spacing: 0;
+  color: #0052f0;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 9px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper64 .aTnAtom3 .component719 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper64 .aTnAtom3 .component719 .component123 {
+  flex-shrink: 0;
+  width: 14px;
+  height: 13px;
+  overflow: hidden;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper65 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  justify-content: space-between;
+  margin-top: 3px;
+  padding-right: 291px;
+  padding-left: 22px;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper65 .text80 {
+  padding: 2px 0px 3px;
+  width: 115px;
+  line-height: 8px;
+  letter-spacing: 0;
+  color: #737373;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper65 .text81 {
+  padding: 2px 0px 3px;
+  width: 117px;
+  line-height: 8px;
+  letter-spacing: 0;
+  color: #737373;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 8px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper66 {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  margin-top: 102px;
+  padding-right: 0;
+  padding-left: 0;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper66 .text82 {
+  width: 256px;
+  letter-spacing: 0;
+  color: #1f1f1f;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
+.allrecords .divT396Artboard9 .autoWrapper67 .autoWrapper66 .text83 {
+  margin: 0px 0px 0px 77px;
+  width: 259px;
+  letter-spacing: 0;
+  color: #1f1f1f;
+  font-family: Manrope, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", SimHei, Arial, Helvetica, sans-serif;
+  font-size: 10px;
+  font-weight: 200;
+}
